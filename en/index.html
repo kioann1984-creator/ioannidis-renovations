@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ioannidis Konstantinos | Renovations - Thessaloniki &amp; Kilkis</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- Navigation (Navbar) -->
+<header class="header">
+    <nav class="navbar container" aria-label="Main navigation">
+        <a href="#hero" class="logo">
+            <img src="../images/logo-ik.jpg" alt="Ioannidis Konstantinos Renovations" class="logo-img">
+            <div class="logo-text">
+                <strong>IOANNIDIS KONSTANTINOS</strong>
+                <span>RENOVATIONS</span>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false"
+                aria-controls="navLinks">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#about">About</a></li>
+            <li class="lang-switch">
+                <a href="../index.html" aria-label="Greek version">EL</a> | <span class="active">EN</span>
+            </li>
+            <li class="nav-socials">
+                <a href="https://www.facebook.com/profile.php?id=61598145478063" target="_blank"
+                   rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/ioannidis.anakainiseis/" target="_blank" rel="noopener noreferrer"
+                   aria-label="Instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </li>
+            <li><a href="tel:6932616572" class="nav-cta"><i class="fa-solid fa-phone"></i> 6932 616 572</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container hero-content">
+        <p class="eyebrow">Kilkis &amp; Thessaloniki</p>
+        <h1>High-craft renovations built to last.</h1>
+        <p class="hero-subtitle">
+            Full residential and commercial renovations, carpentry, marble, drywall, electrical, plumbing,
+            insulation, air conditioning, and monuments with unified coordination and clean execution.
+        </p>
+        <div class="hero-actions">
+            <a href="#contact" class="btn btn-gold">Request a quote</a>
+            <a href="#services" class="btn btn-ghost">Explore services</a>
+        </div>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="section">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">What we do</span>
+            <h2>Our Services</h2>
+            <p>End-to-end solutions for homes and businesses across Kilkis Prefecture and Thessaloniki, with unified
+                coordination and vetted partner crews where required.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+                <h3>Full Renovations</h3>
+                <p>Complete home and retail renovations, interior and exterior spaces, handled carefully at every
+                    stage.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-border-all"></i></div>
+                <h3>Tile &amp; Marble Installation</h3>
+                <p>Specialized tile and marble work for bathrooms, floors, indoor areas, and outdoor spaces.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+                <h3>Carpentry &amp; Custom Joinery</h3>
+                <p>Kitchen cabinetry, wardrobes, vanity units, and wood solutions tailored to your space, via partner
+                    crews.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <h3>Drywall &amp; Suspended Ceilings</h3>
+                <p>Drywall installation, partitions, false ceilings, and concealed lighting structures via partner
+                    crews.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                <h3>Electrical, Plumbing &amp; Sanitary Ware</h3>
+                <p>Plumbing and electrical work as well as sanitary ware installation as part of your renovation, via
+                    partner crews.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-temperature-arrow-down"></i></div>
+                <h3>Thermal Insulation &amp; Painting</h3>
+                <p>Thermal insulation for improved energy efficiency along with interior and exterior painting.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+                <h3>Air Conditioning Installations</h3>
+                <p>AC unit installation with clean technical execution, through certified partner crews.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fa-solid fa-landmark"></i></div>
+                <h3>Monuments</h3>
+                <p>Specialized stonework and monument care with respect for craftsmanship and detail.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio with Filters, Carousel & Lightbox -->
+<section id="portfolio" class="section bg-light">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-subtitle">Our work</span>
+            <h2>Recent Projects</h2>
+            <p>Select a category, scroll horizontally, or click a project to view the full gallery.</p>
+        </div>
+
+        <div class="filter-buttons">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="renovations">Renovations</button>
+            <button class="filter-btn" type="button" data-filter="tiles-marble">Tiles &amp; Marble</button>
+            <button class="filter-btn" type="button" data-filter="carpentry">Carpentry</button>
+            <button class="filter-btn" type="button" data-filter="special-works">Special Works &amp; Insulation</button>
+            <button class="filter-btn" type="button" data-filter="monuments">Monuments</button>
+        </div>
+
+        <div class="portfolio-carousel-wrap">
+            <button class="carousel-btn prev" type="button" aria-label="Previous projects">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="portfolio-grid portfolio-carousel" id="portfolioTrack">
+                <article class="portfolio-item"
+                         data-category="renovations"
+                         data-title="Full Home Renovation"
+                         data-gallery="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+                         alt="Full home renovation" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Full Home Renovation</h3>
+                        <p>Complete interior remodeling</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item"
+                         data-category="renovations"
+                         data-title="Bathrooms"
+                         data-gallery="../images/bath-01.webp|../images/bath-02.webp|../images/bath-03.webp|../images/bath-04.webp|../images/bath-05.webp|../images/bath-06.webp|../images/bath-07.webp|../images/bath-08.webp|../images/bath-09.webp|../images/bath-10.webp|../images/bath-11.webp|../images/bath-12.webp|../images/bath-13.webp|../images/bath-14.webp|../images/bath-15.webp|../images/bath-16.webp|../images/bath-17.webp|../images/bath-18.webp|../images/bath-19.webp|../images/bath-20.webp|../images/bath-21.webp|../images/bath-22.webp|../images/bath-23.webp|../images/bath-24.webp|../images/bath-25.webp|../images/bath-26.webp|../images/bath-27.webp|../images/bath-28.webp|../images/bath-29.webp|../images/bath-30.webp|../images/bath-31.webp|../images/bath-32.webp|../images/bath-33.webp|../images/bath-34.webp|../images/bath-35.webp|../images/bath-36.webp|../images/bath-37.webp|../images/bath-38.webp|../images/bath-39.webp|../images/bath-40.webp|../images/bath-41.webp|../images/bath-42.webp|../images/bath-43.webp|../images/bath-44.webp|../images/bath-45.webp|../images/bath-46.webp|../images/bath-47.webp|../images/bath-48.webp|../images/bath-49.webp|../images/bath-50.webp|../images/bath-51.webp|../images/bath-52.webp|../images/bath-53.webp|../images/bath-54.webp|../images/bath-55.webp|../images/bath-56.webp|../images/bath-57.webp|../images/bath-58.webp|../images/bath-59.webp|../images/bath-60.webp|../images/bath-61.webp|../images/bath-62.webp|../images/bath-63.webp|../images/bath-64.webp|../images/bath-65.webp|../images/bath-66.webp|../images/bath-67.webp|../images/bath-68.webp|../images/bath-69.webp|../images/bath-70.webp|../images/bath-71.webp|../images/bath-72.webp|../images/bath-73.webp|../images/bath-74.webp|../images/bath-75.webp|../images/bath-76.webp|../images/bath-77.webp|../images/bath-78.webp|../images/bath-79.webp|../images/bath-80.webp|../images/bath-81.webp|../images/bath-82.webp|../images/bath-83.webp|../images/bath-84.webp|../images/bath-85.webp|../images/bath-86.webp|../images/bath-87.webp|../images/bath-88.webp|../images/bath-89.webp|../images/bath-90.webp|../images/bath-91.webp|../images/bath-92.webp|../images/bath-93.webp|../images/bath-94.webp|../images/bath-95.webp|../images/bath-96.webp|../images/bath-97.webp|../images/bath-98.webp|../images/bath-99.webp|../images/bath-100.webp|../images/bath-101.webp|../images/bath-102.webp|../images/bath-103.webp|../images/bath-104.webp|../images/bath-105.webp|../images/bath-106.webp|../images/bath-107.webp|../images/bath-108.webp|../images/bath-109.webp|../images/bath-110.webp|../images/bath-111.webp|../images/bath-112.webp|../images/bath-113.webp">
+                    <img src="../images/bath-01.webp"
+                         alt="Bathroom renovation with tiles and sanitary ware" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Bathrooms</h3>
+                        <p>Full bathroom renovations, tiling and plumbing</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item"
+                         data-category="tiles-marble"
+                         data-title="Floors &amp; Exteriors"
+                         data-gallery="../images/tiles-01.webp|../images/tiles-02.webp|../images/tiles-03.webp|../images/tiles-04.webp|../images/tiles-05.webp|../images/tiles-06.webp|../images/tiles-07.webp|../images/tiles-08.webp|../images/tiles-09.webp|../images/tiles-10.webp|../images/tiles-11.webp|../images/tiles-12.webp|../images/tiles-13.webp|../images/tiles-14.webp|../images/tiles-15.webp|../images/tiles-16.webp|../images/tiles-17.webp|../images/tiles-18.webp|../images/tiles-19.webp|../images/tiles-20.webp|../images/tiles-21.webp|../images/tiles-22.webp|../images/tiles-23.webp|../images/tiles-24.webp|../images/tiles-25.webp|../images/tiles-26.webp|../images/tiles-27.webp|../images/tiles-28.webp|../images/tiles-29.webp|../images/tiles-30.webp|../images/tiles-31.webp|../images/tiles-32.webp|../images/tiles-33.webp|../images/tiles-34.webp|../images/tiles-35.webp|../images/tiles-36.webp|../images/tiles-37.webp|../images/tiles-38.webp|../images/tiles-39.webp|../images/tiles-40.webp|../images/tiles-41.webp|../images/tiles-42.webp|../images/tiles-43.webp|../images/tiles-44.webp|../images/tiles-45.webp|../images/tiles-46.webp|../images/tiles-47.webp|../images/tiles-48.webp|../images/tiles-49.webp|../images/tiles-50.webp|../images/tiles-51.webp|../images/tiles-52.webp|../images/tiles-53.webp|../images/tiles-54.webp|../images/tiles-55.webp|../images/tiles-56.webp|../images/tiles-57.webp|../images/tiles-58.webp|../images/tiles-59.webp|../images/tiles-60.webp|../images/tiles-61.webp|../images/tiles-62.webp|../images/tiles-63.webp|../images/tiles-64.webp|../images/tiles-65.webp|../images/tiles-66.webp|../images/tiles-67.webp|../images/tiles-68.webp|../images/tiles-69.webp|../images/tiles-70.webp|../images/tiles-71.webp|../images/tiles-72.webp|../images/tiles-73.webp|../images/tiles-74.webp|../images/tiles-75.webp|../images/tiles-76.webp|../images/tiles-77.webp|../images/tiles-78.webp|../images/tiles-79.webp|../images/tiles-80.webp|../images/tiles-81.webp|../images/tiles-82.webp|../images/tiles-83.webp|../images/tiles-84.webp|../images/tiles-85.webp|../images/tiles-86.webp|../images/tiles-87.webp|../images/tiles-88.webp|../images/tiles-89.webp|../images/tiles-90.webp|../images/tiles-91.webp|../images/tiles-92.webp|../images/tiles-93.webp|../images/tiles-94.webp|../images/tiles-95.webp|../images/tiles-96.webp">
+                    <img src="../images/tiles-01.webp"
+                         alt="Floors and exterior spaces with tiles and marble" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Floors &amp; Exteriors</h3>
+                        <p>Indoor and outdoor tiles and marble</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item"
+                         data-category="carpentry"
+                         data-title="Carpentry &amp; Custom Joinery"
+                         data-gallery="../images/carpentry-01.webp|../images/carpentry-02.webp|../images/carpentry-03.webp|../images/carpentry-04.webp">
+                    <img src="../images/carpentry-01.webp"
+                         alt="Carpentry and custom wood structures" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Carpentry &amp; Custom Joinery</h3>
+                        <p>Custom joinery, wardrobes and cabinetry</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item"
+                         data-category="special-works"
+                         data-title="Insulation"
+                         data-gallery="../images/insulation-01.webp|../images/insulation-02.webp|../images/insulation-03.webp|../images/insulation-04.webp|../images/insulation-05.webp|../images/insulation-06.webp|../images/insulation-07.webp|../images/insulation-08.webp|../images/insulation-09.webp|../images/insulation-10.webp|../images/insulation-11.webp|../images/insulation-12.webp|../images/insulation-13.webp|../images/insulation-14.webp|../images/insulation-15.webp|../images/insulation-16.webp|../images/insulation-17.webp|../images/insulation-18.webp|../images/insulation-19.webp|../images/insulation-20.webp|../images/insulation-21.webp|../images/insulation-22.webp|../images/insulation-23.webp|../images/insulation-24.webp|../images/insulation-25.webp|../images/insulation-26.webp|../images/insulation-27.webp|../images/insulation-28.webp|../images/insulation-29.webp|../images/insulation-30.webp|../images/insulation-31.webp|../images/insulation-32.webp|../images/insulation-33.webp|../images/insulation-34.webp|../images/insulation-35.webp|../images/insulation-36.webp|../images/insulation-37.webp|../images/insulation-38.webp|../images/insulation-39.webp|../images/insulation-40.webp|../images/insulation-41.webp|../images/insulation-42.webp|../images/insulation-43.webp|../images/insulation-44.webp|../images/insulation-45.webp|../images/insulation-46.webp|../images/insulation-47.webp|../images/insulation-48.webp|../images/insulation-49.webp|../images/insulation-50.webp">
+                    <img src="../images/insulation-01.webp"
+                         alt="Thermal insulation and waterproofing works" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Special Works & Insulation</h3>
+                        <p>Thermal insulation, roof waterproofing and building protection</p>
+                    </div>
+                </article>
+
+                <article class="portfolio-item"
+                         data-category="monuments"
+                         data-title="Monuments"
+                         data-gallery="../images/monuments-01.webp|../images/monuments-02.webp|../images/monuments-03.webp|../images/monuments-04.webp|../images/monuments-05.webp|../images/monuments-06.webp|../images/monuments-07.webp|../images/monuments-08.webp|../images/monuments-10.webp|../images/monuments-11.webp|../images/monuments-12.webp|../images/monuments-13.webp|../images/monuments-14.webp|../images/monuments-15.webp|../images/monuments-16.webp|../images/monuments-17.webp|../images/monuments-18.webp|../images/monuments-19.webp|../images/monuments-20.webp|../images/monuments-21.webp|../images/monuments-22.webp|../images/monuments-23.webp|../images/monuments-24.webp|../images/monuments-25.webp|../images/monuments-26.webp|../images/monuments-27.webp|../images/monuments-28.webp|../images/monuments-29.webp|../images/monuments-30.webp|../images/monuments-31.webp|../images/monuments-32.webp|../images/monuments-33.webp|../images/monuments-34.webp|../images/monuments-35.webp|../images/monuments-36.webp|../images/monuments-37.webp|../images/monuments-38.webp|../images/monuments-39.webp|../images/monuments-40.webp|../images/monuments-41.webp|../images/monuments-42.webp|../images/monuments-43.webp|../images/monuments-44.webp|../images/monuments-45.webp|../images/monuments-46.webp|../images/monuments-47.webp|../images/monuments-48.webp|../images/monuments-49.webp|../images/monuments-50.webp|../images/monuments-51.webp|../images/monuments-52.webp|../images/monuments-53.webp|../images/monuments-54.webp|../images/monuments-55.webp|../images/monuments-56.webp|../images/monuments-57.webp|../images/monuments-58.webp|../images/monuments-59.webp|../images/monuments-60.webp|../images/monuments-61.webp|../images/monuments-62.webp|../images/monuments-63.webp|../images/monuments-64.webp|../images/monuments-65.webp|../images/monuments-66.webp|../images/monuments-67.webp|../images/monuments-68.webp|../images/monuments-69.webp|../images/monuments-70.webp">
+                    <img src="../images/monuments-01.webp"
+                         alt="Monument construction and maintenance" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3>Monuments</h3>
+                        <p>Custom stone structures and restorations</p>
+                    </div>
+                </article>
+            </div>
+
+            <button class="carousel-btn next" type="button" aria-label="Next projects">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+    <div class="container about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=800&q=80"
+                 alt="Ioannidis Konstantinos renovation works" loading="lazy">
+        </div>
+        <div class="about-content">
+            <span class="section-subtitle">Ioannidis Konstantinos</span>
+            <h2>Reliable Turnkey Renovations</h2>
+            <p>Serving Kilkis Prefecture and Thessaloniki, we handle full home and commercial renovations as well as
+                targeted works including carpentry, tiles, marble, drywall, plumbing, electrical, painting, thermal
+                insulation, air conditioning, and monuments with partner crews where needed.</p>
+
+            <ul class="features-list">
+                <li><i class="fa-solid fa-check"></i> <strong>Full-scope coverage:</strong> From prep and technical
+                    work through final finishing.
+                </li>
+                <li><i class="fa-solid fa-check"></i> <strong>Bespoke carpentry:</strong> Functional joinery that
+                    complements the renovation.
+                </li>
+                <li><i class="fa-solid fa-check"></i> <strong>Homes &amp; commercial spaces:</strong> Tailored solutions
+                    for your property.
+                </li>
+                <li><i class="fa-solid fa-check"></i> <strong>Trusted partner crews:</strong> Unified coordination for
+                    AC, carpentry, electrical, plumbing, and drywall.
+                </li>
+                <li><i class="fa-solid fa-check"></i> <strong>Direct communication:</strong> Local service across Kilkis
+                    and Thessaloniki.
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section bg-dark">
+    <div class="container contact-centered">
+        <div class="section-header contact-header">
+            <span class="section-subtitle">Contact</span>
+            <h2>Ioannidis Konstantinos Renovations</h2>
+            <p>Call or email us for a free estimate in <strong>Kilkis Prefecture &amp; Thessaloniki</strong>.</p>
+        </div>
+
+        <div class="contact-cards-grid">
+            <a href="tel:6932616572" class="contact-card-box">
+                <i class="fa-solid fa-phone"></i>
+                <span>Mobile</span>
+                <strong>6932 616 572</strong>
+            </a>
+            <a href="tel:2341023481" class="contact-card-box">
+                <i class="fa-solid fa-phone-volume"></i>
+                <span>Landline</span>
+                <strong>23410 23481</strong>
+            </a>
+            <a href="mailto:k.ioann1984@gmail.com?subject=Renovation%20Inquiry" class="contact-card-box">
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+                <strong>k.ioann1984@gmail.com</strong>
+            </a>
+            <div class="contact-card-box">
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Service Area</span>
+                <strong>Kilkis &amp; Thessaloniki</strong>
+            </div>
+        </div>
+
+        <p class="contact-note">
+            This site has no submission forms or tracking cookies.
+            Contact is direct by phone or email.
+        </p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container footer-wrapper">
+        <div class="footer-content">
+            <p>&copy; 2026 Ioannidis Konstantinos Renovations. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=61598145478063" target="_blank"
+                   rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                </a>
+                <a href="https://www.instagram.com/ioannidis.anakainiseis/" target="_blank" rel="noopener noreferrer"
+                   aria-label="Instagram" title="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="tel:6932616572" aria-label="Call 6932 616 572" title="Phone">
+                    <i class="fa-solid fa-phone"></i>
+                </a>
+                <a href="mailto:k.ioann1984@gmail.com" aria-label="Send email" title="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="developer-credit">
+            <span>Web Design &amp; Development by <strong>George Papadopoulos</strong></span>
+            <a href="mailto:pgeorgios84@gmail.com" class="contact-dev-btn">
+                <i class="fa-solid fa-envelope"></i> Contact
+            </a>
+        </div>
+    </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="backToTopBtn" class="back-to-top" type="button" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Lightbox Gallery -->
+<div class="lightbox" id="portfolioLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close gallery">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Previous image">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <figure class="lightbox-figure">
+        <img id="lightboxImg" src="" alt="">
+        <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Next image">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
